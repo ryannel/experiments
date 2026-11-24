@@ -6,6 +6,7 @@ Small, self-contained experiments in making things with AI. Each directory conta
 | --- | --- | --- |
 | **Map creation** | Work with GPT-6 Astra on High to develop a world and guide it from art direction to a reviewed painted map. | [Open the map-making kit](map_creation/README.md) |
 | **Olfactory Atlas** | Explore a photographic scent wheel with 20 families, 82 scent possibilities, a fast zoomable exhibit and downloadable full-quality working files. | [Explore the scent atlas](olfactory_taxonomy/README.md) |
+| **Lock mechanisms** | Explore six animated lock cutaways, open the Blender models and build or inspect your own. | [Open the lock project](lock_mechanisms/) |
 
 ## Get just one experiment
 

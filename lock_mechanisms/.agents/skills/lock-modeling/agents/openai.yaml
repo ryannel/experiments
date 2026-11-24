@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lock Modeling"
+  short_description: "Build and inspect educational lock mechanisms"
+  default_prompt: "Use $lock-modeling to build or revise this lock animation, inspect each component against references, and verify the complete motion."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lock Review"
+  short_description: "Inspect lock geometry, movement and cutaway films"
+  default_prompt: "Use $lock-review to inspect this lock scene and film. Show which parts meet at each critical frame and report anything that blocks the viewer’s understanding."
